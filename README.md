@@ -1,67 +1,16 @@
-<img src="./assets/portrait.svg" width="100%" alt="Samuel Kinyua · Java, Python and OCaml · Montréal, Canada">
+# Samuel Kinyua
 
-<p align="center"><strong>Computer Science at McGill University</strong> · Montréal, Canada</p>
-<p align="center">Thanks for stopping by :)</p>
-<p align="center"><a href="https://triba1-chief.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/samkiny/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/Triba1-Chief?tab=repositories">Repositories</a></p>
+**Making complex systems useful.** I study Computer Science at McGill, with minors in Economics and Psychology. I’m interested in how software can make everyday work easier to understand and manage.
 
-<img src="./assets/divider.svg" width="100%" alt="">
+[Portfolio](https://triba1-chief.github.io/) · [LinkedIn](https://www.linkedin.com/in/samkiny/) · [Résumé](https://triba1-chief.github.io/Samuel-Kinyua-Resume.pdf)
 
-## Identity, with signal
+## Selected work
 
-<table><tr><td width="62%">
-I’m Samuel. I study computer science with minors in economics and psychology. I’m interested in how people use software and where they get stuck.<br><br>
-<strong>2027 interests</strong><br>Technology consulting, systems implementation and data analysis.
-</td><td>
-<code>17 DEC 2026</code><br><br>
-<strong>4</strong> public originals<br>
-<strong>0</strong> stars<br>
-<strong>273</strong> contributions<br>
-<strong>0</strong> followers
-</td></tr></table>
+- [C.R.I.S.E.S](https://github.com/Triba1-Chief/C.R.I.S.E.S) — Our team built a Streamlit dashboard for comparing historical patterns of economic stress. The scores measure cluster membership, not crisis probabilities.
+- [Academic support](https://triba1-chief.github.io/#work) — I proposed a ServiceNow workflow for finding existing answers and routing new student questions to teaching staff.
+- **NoteShare** — I built the login page, Browse search and filters, bookmarks and dictionary lookup for our team’s course-note platform.
+- [Python exercises](https://github.com/Triba1-Chief/Code_Demo) — Try a word puzzle or inspect tests covering all 2,016 pairs of queen positions.
 
-<img src="./assets/divider.svg" width="100%" alt="">
+<img src="./assets/map.svg" width="100%" alt="Selected repositories">
 
-## What moves the work
-
-When several students ask me the same programming question, I look for what they have in common. Sometimes it’s a bug. Other times, everyone missed the same setup step.
-
-That question shaped my [academic support project](https://triba1-chief.github.io/#work). I mapped how students look for help and proposed a ServiceNow workflow that surfaces existing answers and routes new questions.
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-## The tools behind the signal
-
-<img src="./assets/tools.svg" width="100%" alt="Java, Python, OCaml, C, HTML, Assembly, Shell and CSS">
-
-<p align="center">Data analysis &nbsp; · &nbsp; SQL, pandas, NumPy, scikit-learn and Streamlit</p>
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-## Built, shipped, shared
-
-<img src="./assets/map.svg" width="100%" alt="Triba1-Chief and three projects — Assignments, SACCO and Code_Demo">
-
-<img src="./assets/path.svg" width="100%" alt="A guided path from Python puzzles through algorithms to a Spring Boot application and documentation">
-
-| Project | What to explore |
-| --- | --- |
-| [Code_Demo](https://github.com/Triba1-Chief/Code_Demo) | Python puzzles and [tests for all 2,016 pairs of queen positions](https://github.com/Triba1-Chief/Code_Demo/blob/main/test_exercises.py) on a chessboard. |
-| [Assignments](https://github.com/Triba1-Chief/Assignments) | Graph search, Java software design and databases at McGill. |
-| [SACCO](https://github.com/Triba1-Chief/Savings-and-Credit-Cooperative-Management-Platform) | A savings and credit cooperative management system built with Spring Boot and Thymeleaf. |
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-## Momentum, made visible
-
-<img src="./assets/stats.svg" width="100%" alt="4 original public repositories, 0 stars, 273 contributions and 0 followers">
-
-## The trail behind the work
-
-<img src="./assets/activity.svg" width="100%" alt="273 contributions across 18 active days in the year ending December 17, 2026">
-
-<p align="center"><sub>GitHub snapshot · 17 December 2026 · Repository totals exclude forks</sub></p>
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-<p align="center"><strong>KEEP THE SIGNAL MOVING</strong></p>
-<p align="center"><a href="https://triba1-chief.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/samkiny/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/Triba1-Chief?tab=repositories">Repositories</a></p>
+I’m looking for 2027 opportunities in consulting, systems implementation, analytics and software development.
