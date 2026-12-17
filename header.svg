@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 222" width="920" height="222" role="img" aria-labelledby="t">
+<title id="t">Samuel Kinyua — Making complex systems useful.</title>
+<style>text{font-family:Arial,sans-serif}.signal{stroke-dasharray:6 13;animation:move 8s linear infinite}@keyframes move{to{stroke-dashoffset:-190}}@media(prefers-reduced-motion:reduce){.signal{animation:none}}</style>
+<defs><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#fff" opacity=".2"/></pattern></defs>
+<rect width="920" height="222" rx="15" fill="#11141b"/>
+<path d="M630 0H905Q920 0 920 15V207Q920 222 905 222H630Z" fill="#2956bf"/>
+<rect x="630" width="290" height="222" fill="url(#grid)"/>
+<circle cx="44" cy="41" r="6" fill="#ff7233"/><text x="61" y="46" font-size="15" font-weight="bold" letter-spacing="3" fill="#f8eedf">SAMUEL KINYUA</text>
+<text x="35" y="115" font-weight="900" font-size="61" letter-spacing="-2.6" fill="#fff8ec">Making complex</text>
+<text x="35" y="179" font-weight="900" font-size="61" letter-spacing="-2.6" fill="#ff7638">systems useful.</text>
+<g fill="none" stroke-width="5"><path d="M630 60H698V160H855V60H785V110H920" stroke="#12141b"/><path class="signal" d="M630 60H698V160H855V60H785V110H920" stroke="#fff8ec"/></g>
+<g stroke="#11141b" stroke-width="4"><circle cx="698" cy="60" r="22" fill="#ff7233"/><rect x="679" y="141" width="38" height="38" fill="#ffda30" transform="rotate(12 698 160)"/><path d="M855 132L883 160L855 188L827 160Z" fill="#f8eedf"/><circle cx="855" cy="60" r="15" fill="#a8d66d"/></g>
+</svg>
