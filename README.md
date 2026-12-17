@@ -1,6 +1,6 @@
-# Samuel Kinyua
+# **Making complex systems useful**
 
-**Making complex systems useful.** I study Computer Science at McGill, with minors in Economics and Psychology. I’m interested in how software can make everyday work easier to understand and manage.
+I study Computer Science at McGill, with minors in Economics and Psychology. I’m interested in how software can make everyday work easier to understand and manage.
 
 [Portfolio](https://triba1-chief.github.io/) · [LinkedIn](https://www.linkedin.com/in/samkiny/) · [Résumé](https://triba1-chief.github.io/Samuel-Kinyua-Resume.pdf)
 
