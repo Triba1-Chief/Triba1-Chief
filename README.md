@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Computer Science at McGill University</strong> · Montréal, Canada</p>
 <p align="center">Thanks for stopping by :)</p>
-<p align="center"><a href="https://samuel-kinyua.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/samkiny/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/Triba1-Chief?tab=repositories">Repositories</a></p>
+<p align="center"><a href="https://triba1-chief.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/samkiny/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/Triba1-Chief?tab=repositories">Repositories</a></p>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
@@ -25,7 +25,7 @@ I’m Samuel. I study computer science with minors in economics and psychology. 
 
 When several students ask me the same programming question, I look for what they have in common. Sometimes it’s a bug. Other times, everyone missed the same setup step.
 
-That question shaped my [academic support project](https://samuel-kinyua.vercel.app/#work). I mapped how students look for help and proposed a ServiceNow workflow that surfaces existing answers and routes new questions.
+That question shaped my [academic support project](https://triba1-chief.github.io/#work). I mapped how students look for help and proposed a ServiceNow workflow that surfaces existing answers and routes new questions.
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
@@ -64,4 +64,4 @@ That question shaped my [academic support project](https://samuel-kinyua.vercel.
 <img src="./assets/divider.svg" width="100%" alt="">
 
 <p align="center"><strong>KEEP THE SIGNAL MOVING</strong></p>
-<p align="center"><a href="https://samuel-kinyua.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/samkiny/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/Triba1-Chief?tab=repositories">Repositories</a></p>
+<p align="center"><a href="https://triba1-chief.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/samkiny/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/Triba1-Chief?tab=repositories">Repositories</a></p>
